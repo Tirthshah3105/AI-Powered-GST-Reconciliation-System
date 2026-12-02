@@ -1,0 +1,52 @@
+/**
+ * Vercel Deployment Configuration
+ * Paste into vercel.json in project root
+ */
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "createdAt": 1711737600000,
+  "env": [
+    {
+      "key": "NEXT_PUBLIC_SUPABASE_URL",
+      "value": "your_supabase_url"
+    },
+    {
+      "key": "NEXT_PUBLIC_SUPABASE_ANON_KEY",
+      "value": "@supabase_anon_key"
+    },
+    {
+      "key": "SUPABASE_SERVICE_ROLE_KEY",
+      "value": "@supabase_service_role_key"
+    },
+    {
+      "key": "GOOGLE_API_KEY",
+      "value": "@google_api_key"
+    },
+    {
+      "key": "WHATSAPP_TOKEN",
+      "value": "@whatsapp_token"
+    },
+    {
+      "key": "WHATSAPP_PHONE_ID",
+      "value": "@whatsapp_phone_id"
+    },
+    {
+      "key": "RAZORPAY_KEY_ID",
+      "value": "@razorpay_key_id"
+    },
+    {
+      "key": "RAZORPAY_KEY_SECRET",
+      "value": "@razorpay_key_secret"
+    },
+    {
+      "key": "NEXT_PUBLIC_APP_URL",
+      "value": "https://reconcileiq.in"
+    }
+  ],
+  "buildConfig": {
+    "nodeVersion": "18.x"
+  }
+}
