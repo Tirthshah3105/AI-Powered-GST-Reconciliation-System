@@ -1,5 +1,16 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Screenshots
+
+### Dashboard
+![GST Reconciliation Command Center Dashboard](../demo/screenshots/dashboard.jpg)
+
+### Invoices (AI Extraction)
+![AI Invoice Upload and Extraction](../demo/screenshots/invoices.jpg)
+
+### Reconciliation (ITC Risk Analysis)
+![ITC Risk Analysis and Reconciliation](../demo/screenshots/reconciliation.jpg)
+
 ## Getting Started
 
 First, run the development server:
